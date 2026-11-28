@@ -6,17 +6,17 @@ Claude Code · Pi Agent · Qoder CLI · OpenCode
 
 ---
 
-### 🧩 [pi-kit](https://github.com/Spoon94/pi-kit) · runtime
+### 🧩 [pi-kit](https://github.com/Spoon94/pi-kit)
 
 Extensions for [pi](https://github.com/earendil-works/pi), one install for all of them.
 
 - **vigil-todo** — task board plus background jobs: evidence-based completion, retries with backoff, wake delivery, one-key halt
 
-### 🧰 [skill-vault](https://github.com/Spoon94/skill-vault) · knowledge
+### 🧰 [skill-vault](https://github.com/Spoon94/skill-vault)
 
 **64** self-contained [Agent Skills](https://agentskills.io/specification) any compatible agent can load — explain & draw, dev workflow, retrieval, notes & memory, ops & integrations, docs & design.
 
-### 🦦 [cli-zoo](https://github.com/Spoon94/cli-zoo) · terminal
+### 🦦 [cli-zoo](https://github.com/Spoon94/cli-zoo)
 
 Shell tools for AI-coding workflows, symlink-installed.
 
@@ -27,4 +27,4 @@ Shell tools for AI-coding workflows, symlink-installed.
 
 ---
 
-Three layers of one stack: what the agent knows, where it runs, and how it keeps working.
+Skills for the agent, extensions for its runtime, and a few tools for the terminal you drive it from.
