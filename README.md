@@ -2,7 +2,7 @@
 
 **AI Navigator** · I build the tooling layer that AI coding agents run on.
 
-Claude Code · Codex CLI · pi · OpenCode
+Claude Code · Pi Agent · Qoder CLI · OpenCode
 
 ---
 
