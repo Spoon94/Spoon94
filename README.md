@@ -1,20 +1,30 @@
 # Spoon
 
-**AI Navigator** · learning AI, specializing in **AI Harness**
+**AI Navigator** · I build the tooling layer that AI coding agents run on.
 
-I build tooling for **AI coding agents** — skill collections, CLI utilities, and knowledge systems that make day-to-day work with agents faster.
+Claude Code · Codex CLI · pi · OpenCode
 
 ---
 
-### 📦 [skill-vault](https://github.com/Spoon94/skill-vault)
+### 🧰 [skill-vault](https://github.com/Spoon94/skill-vault) · knowledge
 
-**63** self-contained **[Agent Skills](https://agentskills.io/specification)** for Claude Code, Codex CLI, Copilot CLI, Gemini CLI and OpenCode — grouped by scenario: explain & draw · dev workflow · retrieval · notes & memory · ops & integrations · docs & design.
+**64** self-contained [Agent Skills](https://agentskills.io/specification) any compatible agent can load — explain & draw, dev workflow, retrieval, notes & memory, ops & integrations, docs & design.
 
-### 🦦 [cli-zoo](https://github.com/Spoon94/cli-zoo)
+### 🦦 [cli-zoo](https://github.com/Spoon94/cli-zoo) · terminal
 
-A small zoo of shell tools for AI-coding workflows, symlink-installed to `$PREFIX`.
+Shell tools for AI-coding workflows, symlink-installed.
 
-- **otter** — tmux session with your AI CLI, yazi, nvim and lazygit in one layout
-- **wren** — two-line Dracula statusline for Claude Code, pi, Qoder CLI and opencode
+- **otter** — tmux + AI CLI + yazi + nvim + lazygit in one working layout
+- **wren** — a two-line Dracula statusline for Claude Code, pi, Qoder CLI and opencode
 
 ![wren statusline](https://raw.githubusercontent.com/Spoon94/cli-zoo/main/docs/wren-preview.svg)
+
+### 🧩 [pi-kit](https://github.com/Spoon94/pi-kit) · runtime
+
+Extensions for [pi](https://github.com/earendil-works/pi), one install for all of them.
+
+- **vigil-todo** — task board plus background jobs: evidence-based completion, retries with backoff, wake delivery, one-key halt
+
+---
+
+What the agent knows → where it runs → how it keeps working.
